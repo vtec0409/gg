@@ -1,0 +1,6 @@
+{
+  "name": "Neural Audio Splitter",
+  "description": "Extracts audio from YouTube and splits it into discrete stems and objects using deep learning and AI analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
